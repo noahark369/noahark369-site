@@ -739,10 +739,15 @@
     hideSmallPasswordMessage();
     hideSmallForgotPasswordMessage();
     hideSmallLogoutMessage();
-    showResetBox(false);
+    var hasResetToken = !!getQueryParam("reset_token");
+    showResetBox(hasResetToken);
 
     var token = getSavedToken();
     if (!token) {
+      if (hasResetToken) {
+        showStatus("Please enter your new password below.", true);
+        return;
+      }
       showStatus("You are not logged in. Please log in first, then return to this page.", false);
       return;
     }
@@ -764,7 +769,7 @@
 
       fillProfile(data);
       saveToken(token);
-      showStatus("Profile loaded successfully.", true);
+      showStatus(hasResetToken ? "Please enter your new password below." : "Profile loaded successfully.", true);
     } catch (e) {
       showStatus("Network error while loading your profile. Please refresh and try again. " + (e && e.message ? e.message : ""), false);
     }
@@ -968,11 +973,6 @@
       hideSmallForgotPasswordMessage();
       hideSmallLogoutMessage();
     });
-  }
-
-  if (getQueryParam("reset_token")) {
-    showResetBox(true);
-    showStatus("Please enter your new password below.", true);
   }
 
   loadProfile();
