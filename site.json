@@ -1,0 +1,112 @@
+{
+  "site_url": "https://www.noahark369.com",
+  "api_base": "https://dwejihcryeflibtkcttt.supabase.co/functions/v1/account",
+  "default_description": "NoahArk369 is a disciplined Gold (XAUUSD) Expert Advisor for MetaTrader 4 and MetaTrader 5, built for investors who value risk control.",
+  "contact": {
+    "email_sales": "sales@noahark369.com",
+    "email_support": "support@noahark369.com",
+    "address": "5776 Warwick St, Dearborn, MI 48228, USA",
+    "whatsapp": "https://wa.me/13138578764?text=Hello%20NoahArk369%2C%20I%20need%20support.",
+    "telegram": "https://t.me/NoahArk369",
+    "youtube": "https://youtube.com/@NoahArk369"
+  },
+  "nav": [
+    {"href": "/", "label": "Home"},
+    {"href": "/about-noahark369", "label": "About", "children": [
+      {"href": "/about-noahark369", "label": "About NoahArk369"},
+      {"href": "/about-noahark369/how-noahark-works", "label": "How NoahArk Works"},
+      {"href": "/about-noahark369/differentiation", "label": "Differentiation"},
+      {"href": "/how-it-works", "label": "Activation Process"}
+    ]},
+    {"href": "/performance-backtests", "label": "Performance"},
+    {"href": "/crisis-day", "label": "Crisis Day"},
+    {"href": "/subscription-plans", "label": "Plans"},
+    {"href": "/download-products", "label": "Downloads"},
+    {"href": "/affiliate-program", "label": "Affiliate"},
+    {"href": "/faq", "label": "FAQ"}
+  ],
+  "sources": {
+    "/": "/",
+    "/about-noahark369": "/about-noahark369",
+    "/about-noahark369/how-noahark-works": "/about-noahark369/how-noahark-works",
+    "/about-noahark369/differentiation": "/about-noahark369/differentiation",
+    "/subscription-plans": "/subscription-plans",
+    "/get-access": "/get-access",
+    "/get-access-ar": "/get-access-ar",
+    "/performance-backtests": "/performance-backtests-1",
+    "/crisis-day": "/crisis-day",
+    "/download-products": "/download-products",
+    "/affiliate-program": "/affiliate-program",
+    "/faq": "/faq",
+    "/terms-conditions": "/terms-conditions",
+    "/how-it-works": "/how-it-works",
+    "/privacy-policy": "/privacy-policy",
+    "/data-safety": "/data-safety",
+    "/refund-policy": "/refund-policy",
+    "/cancellation-policy": "/cancellation-policy",
+    "/buy-products": "/buy-products",
+    "/customer-care-support-survey": "/customer-care-support-survey",
+    "/requirements-pre-qualify-buyers": "/requirements-pre-qualify-buyers",
+    "/create-account": "/create-account",
+    "/create-second-account": "/create-second-account",
+    "/login-account": "/login-account",
+    "/user-gateway": "/user-gateway",
+    "/user-profile": "/user-profile",
+    "/activation-form-response": "/activation-form-response",
+    "/subscription-start": "/subscription-start",
+    "/payment-success": "/payment-success",
+    "/payment-cancelled": "/payment-cancelled",
+    "/successful-subscription": "/successful-subscription",
+    "/failed-subscription": "/failed-subscription",
+    "/email-preferences": "/email-preferences"
+  },
+  "static": {
+    "/admin": "pages/admin.html",
+    "/404": "pages/404.html"
+  },
+  "pages": {
+    "/get-access-ar": {"lang": "ar"},
+    "/email-preferences": {"title": "NoahArk369 | Email Preferences", "noindex": true},
+    "/admin": {"title": "NoahArk369 | Admin", "noindex": true},
+    "/404": {"title": "NoahArk369 | Page not found", "noindex": true}
+  },
+  "noindex": [
+    "/create-account", "/create-second-account", "/login-account", "/user-gateway", "/user-profile",
+    "/requirements-pre-qualify-buyers", "/activation-form-response", "/subscription-start",
+    "/payment-success", "/payment-cancelled", "/successful-subscription", "/failed-subscription",
+    "/email-preferences", "/customer-care-support-survey"
+  ],
+  "redirects": {
+    "/home-1": "/",
+    "/landing-page": "/get-access",
+    "/about-noahark369-1": "/about-noahark369",
+    "/crisis-day-1": "/crisis-day",
+    "/performance-backtests-1": "/performance-backtests",
+    "/differentiation": "/about-noahark369/differentiation",
+    "/freight-dispatch-academy": "/",
+    "/product/*": "/download-products",
+    "/cart": "/",
+    "/wishlist": "/",
+    "/account": "/login-account",
+    "/account/*": "/login-account"
+  },
+  "temp_redirects": {},
+  "drop_buttons_to": [],
+  "brand_images": {
+    "logo.png": "images/29_noahark369_logo-_transparency-high.png",
+    "logo-white.png": "images/30_noahark369-logo_white-high.png"
+  },
+  "text_fixes": {
+    "noahark365.com": "noahark369.com",
+    "NoahaArk369": "NoahArk369"
+  },
+  "extra_images": {
+    "https://primary.jwwb.nl/public/h/e/p/temp-dzmypkfomgzvcbvhapqg/17-593-64-high.png": "images/520_gallery-17-593-64-high.png",
+    "https://primary.jwwb.nl/public/h/e/p/temp-dzmypkfomgzvcbvhapqg/33-177-69-high.png": "images/521_gallery-33-177-69-high.png",
+    "https://primary.jwwb.nl/public/h/e/p/temp-dzmypkfomgzvcbvhapqg/50-874-50-high.png": "images/522_gallery-50-874-50-high.png",
+    "https://primary.jwwb.nl/public/h/e/p/temp-dzmypkfomgzvcbvhapqg/51-289-25-high.png": "images/523_gallery-51-289-25-high.png",
+    "https://primary.jwwb.nl/public/h/e/p/temp-dzmypkfomgzvcbvhapqg/85-747-98-high.png": "images/524_gallery-85-747-98-high.png",
+    "https://primary.jwwb.nl/public/h/e/p/temp-dzmypkfomgzvcbvhapqg/94-814-42-high.png": "images/525_gallery-94-814-42-high.png",
+    "https://primary.jwwb.nl/public/h/e/p/temp-dzmypkfomgzvcbvhapqg/95-514-72-high.png": "images/526_gallery-95-514-72-high.png"
+  }
+}
