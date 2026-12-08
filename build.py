@@ -287,7 +287,7 @@ def page(path, meta, body, ctx):
 
 def out_path(path):
     if path == "/": return os.path.join(DIST, "index.html")
-    return os.path.join(DIST, path.strip("/"), "index.html")
+    return os.path.join(DIST, path.strip("/") + ".html")  # Pages serves /x from x.html (no trailing slash)
 
 def build():
     if os.path.isdir(DIST): shutil.rmtree(DIST)
