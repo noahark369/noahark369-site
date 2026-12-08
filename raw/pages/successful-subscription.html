@@ -1,0 +1,95 @@
+<!-- source: /successful-subscription | title: NoahArk369 | Successful Subscription -->
+<div class="main-content">
+    
+<main id="main-content" class="block-content">
+    <div data-section-name="content" class="jw-section jw-section-content jw-responsive">
+        <div class="jw-block-element"><div id="jw-element-667414699" data-jw-element-id="667414699" class="jw-tree-node jw-element jw-strip-root jw-tree-container jw-responsive jw-node-is-first-child jw-node-is-last-child">
+    <div id="jw-element-667414700" data-jw-element-id="667414700" class="jw-tree-node jw-element jw-strip jw-tree-container jw-responsive jw-strip--default jw-strip--style-color jw-strip--color-accent jw-strip--padding-both jw-strip--vertical-padding-default jw-strip--border-shape-none jw-node-is-first-child jw-strip--primary">
+    <div class="jw-strip__background-container"><div class="jw-strip__background"></div></div><div class="jw-strip__content-container"><div class="jw-strip__content jw-responsive">
+                    <div id="jw-element-667414702" data-jw-element-id="667414702" class="jw-tree-node jw-element jw-image-text jw-node-is-first-child jw-node-is-last-child">
+    <div class="jw-element-imagetext-text">
+            <h1 data-start="234" data-end="263" class="jw-heading-130">Successful Subscription</h1>    </div>
+</div></div></div></div><div id="jw-element-667414701" data-jw-element-id="667414701" class="jw-tree-node jw-element jw-strip jw-tree-container jw-responsive jw-strip--default jw-strip--style-color jw-strip--color-default jw-strip--padding-both jw-strip--vertical-padding-default jw-strip--border-shape-none jw-node-is-last-child">
+    <div class="jw-strip__background-container"><div class="jw-strip__background"></div></div><div class="jw-strip__content-container"><div class="jw-strip__content jw-responsive"><div id="jw-element-667414703" data-jw-element-id="667414703" class="jw-tree-node jw-element jw-html jw-node-is-first-child">
+    <div class="jw-html-wrapper">
+    <div id="na-status-wrap" style="max-width:700px;margin:60px auto;padding:32px 24px;text-align:center;font-family:Arial,sans-serif;">
+  <h1 style="margin-bottom:16px;">Processing your subscription...</h1>
+  <p id="na-status-text" style="font-size:16px;line-height:1.6;color:#444;">
+    Please wait while we verify your subscription details.
+  </p>
+</div>
+
+<script>
+(async function () {
+  const params = new URLSearchParams(window.location.search);
+  const sessionId = params.get('session_id');
+  const statusText = document.getElementById('na-status-text');
+
+  const successUrl = 'https://www.noahark369.com/activation-form-response';
+  const failedUrl  = 'https://www.noahark369.com/failed-subscription';
+
+  if (!sessionId) {
+    statusText.textContent = 'Session ID is missing. Redirecting...';
+    setTimeout(() => { window.location.href = failedUrl; }, 1200);
+    return;
+  }
+
+  const endpoint =
+    'https://elitequalification.com/wp-json/noahark-stripe/v1/checkout-status?session_id=' +
+    encodeURIComponent(sessionId);
+
+  let tries = 0;
+  const maxTries = 12;
+
+  async function checkStatus() {
+    try {
+      const res = await fetch(endpoint, { cache: 'no-store' });
+      const json = await res.json();
+
+      if (json.ok && json.status === 'success') {
+        statusText.textContent = 'Subscription verified successfully. Redirecting...';
+        setTimeout(() => { window.location.href = successUrl; }, 800);
+        return;
+      }
+
+      if (json.ok && json.status === 'trial_blocked') {
+        statusText.textContent = 'Your subscription could not be completed. Redirecting...';
+        setTimeout(() => { window.location.href = failedUrl; }, 800);
+        return;
+      }
+
+      if (json.ok && json.status === 'pending') {
+        tries++;
+        statusText.textContent = 'Please wait while we confirm your subscription...';
+
+        if (tries < maxTries) {
+          setTimeout(checkStatus, 1500);
+          return;
+        }
+
+        statusText.textContent = 'Verification timed out. Redirecting...';
+        setTimeout(() => { window.location.href = failedUrl; }, 1000);
+        return;
+      }
+
+      statusText.textContent = 'Unexpected response. Redirecting...';
+      setTimeout(() => { window.location.href = failedUrl; }, 1000);
+    } catch (e) {
+      statusText.textContent = 'Connection error. Redirecting...';
+      setTimeout(() => { window.location.href = failedUrl; }, 1000);
+    }
+  }
+
+  checkStatus();
+})();
+</script>    </div>
+</div><div id="jw-element-667414704" data-jw-element-id="667414704" class="jw-tree-node jw-element jw-button jw-node-is-last-child">
+    <div class="jw-btn-container jw-btn-is-center">
+            <a href="/" title="Home" class="jw-element-content jw-btn jw-btn--size-medium jw-btn--icon-position-start" style="">
+                        <span class="jw-btn-caption">
+                Home            </span>
+        </a>
+    </div>
+</div></div></div></div></div></div>            </div>
+</main>
+    </div>

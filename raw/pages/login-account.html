@@ -1,0 +1,409 @@
+<!-- source: /login-account | title: NoahArk369 | Login Account -->
+<div class="main-content">
+    
+<main id="main-content" class="block-content">
+    <div data-section-name="content" class="jw-section jw-section-content jw-responsive">
+        <div class="jw-block-element"><div id="jw-element-672392422" data-jw-element-id="672392422" class="jw-tree-node jw-element jw-strip-root jw-tree-container jw-responsive jw-node-is-first-child jw-node-is-last-child">
+    <div id="jw-element-672392423" data-jw-element-id="672392423" class="jw-tree-node jw-element jw-strip jw-tree-container jw-responsive jw-strip--default jw-strip--style-color jw-strip--color-accent jw-strip--padding-both jw-strip--vertical-padding-default jw-strip--border-shape-none jw-node-is-first-child jw-strip--primary">
+    <div class="jw-strip__background-container"><div class="jw-strip__background"></div></div><div class="jw-strip__content-container"><div class="jw-strip__content jw-responsive">
+                    <div id="jw-element-672392426" data-jw-element-id="672392426" class="jw-tree-node jw-element jw-image-text jw-node-is-first-child jw-node-is-last-child">
+    <div class="jw-element-imagetext-text">
+            <h1 class="jw-heading-130">Login Account</h1>    </div>
+</div></div></div></div><div id="jw-element-672392424" data-jw-element-id="672392424" class="jw-tree-node jw-element jw-strip jw-tree-container jw-responsive jw-strip--default jw-strip--style-color jw-strip--color-default jw-strip--padding-both jw-strip--vertical-padding-default jw-strip--border-shape-none jw-node-is-last-child">
+    <div class="jw-strip__background-container"><div class="jw-strip__background"></div></div><div class="jw-strip__content-container"><div class="jw-strip__content jw-responsive"><div id="jw-element-672392427" data-jw-element-id="672392427" class="jw-tree-node jw-element jw-html jw-node-is-first-child">
+    <div class="jw-html-wrapper">
+    <!-- NoahArk369 Login Account Only -->
+<section class="na-auth" aria-labelledby="na-auth-title">
+  <div class="na-card">
+    <header class="na-header">
+      <div class="na-badge" aria-hidden="true">Login</div>
+      <h2 id="na-auth-title" class="na-title">Login to Your NoahArk369 Account</h2>
+      <p class="na-subtitle">
+        Login using your email address, account number, and password.
+      </p>
+    </header>
+
+    <div class="na-note" role="note">
+      <strong>Important:</strong> you must verify your email before login.
+    </div>
+
+    <div class="na-note" role="note" style="margin-top:-8px;">
+      <strong>Reminder:</strong> if you need to update your account under the same profile, always log in here first. One profile can manage one Demo account and one Real account only.
+    </div>
+
+    <div class="na-global-status" id="naGlobalStatus" aria-live="polite"></div>
+
+    <section class="na-panel" id="naLoginPanel">
+      <h3 class="na-panel-title">Login Account</h3>
+      <p class="na-panel-text">
+        Enter the same email, account number, and password used during account creation.
+      </p>
+
+      <form id="naLoginForm" class="na-form" novalidate="">
+        <fieldset class="na-fieldset">
+          <legend class="na-legend">Login Details</legend>
+
+          <label class="na-input-wrap">
+            <span class="na-label">Email Address *</span>
+            <input type="email" id="naLoginEmail" class="na-input" placeholder="Enter your email address" required="">
+          </label>
+
+          <label class="na-input-wrap">
+            <span class="na-label">Account Number *</span>
+            <input type="text" id="naLoginAccountNumber" class="na-input" inputmode="numeric" placeholder="Enter your account number" required="">
+          </label>
+
+          <label class="na-input-wrap">
+            <span class="na-label">Password *</span>
+            <input type="password" id="naLoginPassword" class="na-input" placeholder="Enter your password" required="">
+          </label>
+        </fieldset>
+
+        <div class="na-actions">
+          <button type="submit" class="na-btn" id="naLoginBtn">Login</button>
+          <div class="na-status" id="naLoginStatus" aria-live="polite">
+            Please enter your login details.
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="na-panel" id="naForgotPanel">
+      <h3 class="na-panel-title">Forgot Password</h3>
+      <p class="na-panel-text">
+        If you forgot your password, enter your registered email address below and we will send you a password reset email.
+      </p>
+
+      <form id="naForgotForm" class="na-form" novalidate="">
+        <fieldset class="na-fieldset">
+          <legend class="na-legend">Reset Password</legend>
+
+          <label class="na-input-wrap">
+            <span class="na-label">Registered Email Address *</span>
+            <input type="email" id="naForgotEmail" class="na-input" placeholder="Enter your registered email address" required="">
+          </label>
+        </fieldset>
+
+        <div class="na-actions">
+          <button type="submit" class="na-btn na-btn-secondary" id="naForgotBtn">Send Reset Email</button>
+          <div class="na-status" id="naForgotStatus" aria-live="polite">
+            Enter your registered email address to receive a reset link.
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="na-panel na-hidden" id="naVerifyPanel">
+      <h3 class="na-panel-title">Verification Required</h3>
+      <p class="na-panel-text" id="naVerifyText">
+        Your email is not verified yet. Please verify your email before login.
+      </p>
+
+      <form id="naResendForm" class="na-inline-form" novalidate="">
+        <input type="hidden" id="naResendEmail">
+        <input type="hidden" id="naResendAccountNumber">
+        <button type="submit" class="na-btn na-btn-secondary" id="naResendBtn">Resend Verification Email</button>
+        <div class="na-status" id="naResendStatus" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <div class="na-switch-link">
+      Don’t have an account?
+      <a href="https://www.noahark369.com/create-account">Create a New Account</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .na-auth { padding:24px 0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; }
+  .na-card { max-width:860px; margin:0 auto; border:1px solid #e7e7e7; border-radius:16px; padding:22px; background:#fff; box-shadow:0 10px 24px rgba(0,0,0,.06); }
+  .na-header { margin-bottom:14px; }
+  .na-badge { display:inline-block; padding:6px 10px; border-radius:999px; font-size:12px; background:#f4f4f4; color:#333; }
+  .na-title { margin:10px 0 6px; font-size:22px; line-height:1.2; color:#111; }
+  .na-subtitle { margin:0; color:#444; font-size:14px; }
+  .na-note { margin:10px 0 18px; padding:12px 14px; border-left:4px solid #111; background:#f8f8f8; border-radius:12px; color:#222; font-size:14px; }
+  .na-global-status { margin:0 0 16px; font-size:14px; color:#222; }
+  .na-panel { border:1px solid #e7e7e7; border-radius:14px; padding:16px; margin:0 0 16px; background:#fff; }
+  .na-panel-title { margin:0 0 8px; font-size:18px; color:#111; }
+  .na-panel-text { margin:0 0 12px; font-size:14px; color:#444; line-height:1.5; }
+  .na-hidden { display:none !important; }
+  .na-form { margin-top:6px; }
+  .na-inline-form { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  .na-fieldset { border:1px solid #e7e7e7; border-radius:14px; padding:14px; margin:0 0 14px; }
+  .na-legend { padding:0 8px; font-weight:700; color:#111; font-size:14px; }
+  .na-input-wrap { display:block; margin-bottom:12px; }
+  .na-label { display:block; margin-bottom:6px; font-size:14px; font-weight:600; color:#111; }
+  .na-input { width:100%; padding:12px 14px; border:1px solid #dcdcdc; border-radius:12px; font-size:14px; box-sizing:border-box; background:#fff; }
+  .na-actions { display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+  .na-btn {
+    padding:12px 16px; border-radius:14px; border:0; background:#111; color:#fff;
+    font-weight:700; cursor:pointer; text-decoration:none; display:inline-flex; align-items:center; justify-content:center;
+  }
+  .na-btn:disabled { opacity:.45; cursor:not-allowed; }
+  .na-btn-secondary { background:#1e61c2; }
+  .na-status { font-size:13px; color:#444; min-width:280px; }
+  .na-switch-link { font-size:14px; color:#444; }
+  .na-switch-link a { color:#1e61c2; text-decoration:none; font-weight:700; }
+  .na-switch-link a:hover { text-decoration:underline; }
+
+  @media (max-width: 640px) {
+    .na-card { padding:16px; }
+    .na-title { font-size:20px; }
+    .na-actions { align-items:flex-start; }
+    .na-status { min-width:unset; width:100%; }
+  }
+</style>
+
+<script>
+(function () {
+  const API_BASE = "https://elitequalification.com/wp-json";
+  const LOGIN_URL = API_BASE + "/noahark-user/v1/login";
+  const RESEND_URL = API_BASE + "/noahark-user/v1/resend-verification";
+  const FORGOT_URL = API_BASE + "/noahark-user/v1/forgot-password";
+
+  const globalStatus = document.getElementById("naGlobalStatus");
+
+  const loginForm = document.getElementById("naLoginForm");
+  const loginBtn = document.getElementById("naLoginBtn");
+  const loginStatus = document.getElementById("naLoginStatus");
+  const loginEmail = document.getElementById("naLoginEmail");
+  const loginAccountNumber = document.getElementById("naLoginAccountNumber");
+  const loginPassword = document.getElementById("naLoginPassword");
+
+  const forgotForm = document.getElementById("naForgotForm");
+  const forgotBtn = document.getElementById("naForgotBtn");
+  const forgotStatus = document.getElementById("naForgotStatus");
+  const forgotEmail = document.getElementById("naForgotEmail");
+
+  const verifyPanel = document.getElementById("naVerifyPanel");
+  const verifyText = document.getElementById("naVerifyText");
+  const resendForm = document.getElementById("naResendForm");
+  const resendBtn = document.getElementById("naResendBtn");
+  const resendStatus = document.getElementById("naResendStatus");
+  const resendEmail = document.getElementById("naResendEmail");
+  const resendAccountNumber = document.getElementById("naResendAccountNumber");
+
+  function setGlobalStatus(message) {
+    globalStatus.textContent = message || "";
+  }
+
+  function digitsOnly(el) {
+    el.value = el.value.replace(/[^\d]/g, "");
+  }
+
+  function isValidEmail(email) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email || "").trim());
+  }
+
+  function show(el) {
+    el.classList.remove("na-hidden");
+  }
+
+  function qs(name) {
+    return new URLSearchParams(window.location.search).get(name);
+  }
+
+  function handleQueryStates() {
+    const verified = qs("verified");
+    const verifyStatus = qs("status");
+    const verifyMessage = qs("message");
+
+    if (verified === "1") {
+      show(verifyPanel);
+      verifyText.textContent = "Your email was verified successfully. You can now log in below.";
+      setGlobalStatus("Email verified successfully. Please log in.");
+    } else if (verifyStatus === "invalid" || verifyStatus === "expired" || verifyStatus === "failed") {
+      show(verifyPanel);
+      verifyText.textContent = verifyMessage
+        ? decodeURIComponent(verifyMessage)
+        : "This verification link is invalid or expired. Please resend the verification email.";
+      setGlobalStatus("Your verification link is invalid or expired. Please resend a new verification email.");
+    }
+  }
+
+  function setStoredToken(token) {
+    if (!token) return;
+    localStorage.setItem("noahark_user_session_token", token);
+    localStorage.setItem("na_user_session_token", token);
+  }
+
+  loginAccountNumber.addEventListener("input", function () {
+    digitsOnly(loginAccountNumber);
+  });
+
+  loginForm.addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    const email = loginEmail.value.trim();
+    const accountNumber = loginAccountNumber.value.trim();
+    const password = loginPassword.value;
+
+    if (!isValidEmail(email)) {
+      loginStatus.textContent = "Please enter a valid email address.";
+      return;
+    }
+
+    if (!accountNumber) {
+      loginStatus.textContent = "Please enter your account number.";
+      return;
+    }
+
+    if (!password) {
+      loginStatus.textContent = "Please enter your password.";
+      return;
+    }
+
+    loginBtn.disabled = true;
+    loginBtn.textContent = "Logging in...";
+    loginStatus.textContent = "Checking your login details...";
+
+    try {
+      const res = await fetch(LOGIN_URL, {
+        method: "POST",
+        credentials: "include",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          email: email,
+          accountNumber: accountNumber,
+          password: password
+        })
+      });
+
+      const data = await res.json().catch(function () { return {}; });
+
+      if (!res.ok || !data.success) {
+        loginStatus.textContent = data.message || "Login failed. Please check your details and try again.";
+        loginBtn.disabled = false;
+        loginBtn.textContent = "Login";
+
+        if (data.message && String(data.message).toLowerCase().indexOf("verify") !== -1) {
+          resendEmail.value = email;
+          resendAccountNumber.value = accountNumber;
+          show(verifyPanel);
+        }
+
+        return;
+      }
+
+      if (data.sessionToken) {
+        setStoredToken(data.sessionToken);
+      }
+
+      loginStatus.textContent = data.message || "Login successful.";
+
+      const redirectUrl = data.redirectUrl || "https://www.noahark369.com/user-profile";
+      window.location.href = redirectUrl;
+    } catch (err) {
+      loginStatus.textContent = "Network error. Please refresh and try again.";
+      loginBtn.disabled = false;
+      loginBtn.textContent = "Login";
+    }
+  });
+
+  forgotForm.addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    const email = forgotEmail.value.trim();
+
+    if (!isValidEmail(email)) {
+      forgotStatus.textContent = "Please enter a valid registered email address.";
+      return;
+    }
+
+    forgotBtn.disabled = true;
+    forgotBtn.textContent = "Sending...";
+    forgotStatus.textContent = "Sending password reset email...";
+
+    try {
+      const res = await fetch(FORGOT_URL, {
+        method: "POST",
+        credentials: "include",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          email: email
+        })
+      });
+
+      const data = await res.json().catch(function () { return {}; });
+
+      if (!res.ok || !data.success) {
+        forgotStatus.textContent = data.message || "Failed to send reset email.";
+        forgotBtn.disabled = false;
+        forgotBtn.textContent = "Send Reset Email";
+        return;
+      }
+
+      forgotStatus.textContent = data.message || "Password reset email sent successfully.";
+      forgotBtn.disabled = false;
+      forgotBtn.textContent = "Send Reset Email";
+    } catch (err) {
+      forgotStatus.textContent = "Network error. Please refresh and try again.";
+      forgotBtn.disabled = false;
+      forgotBtn.textContent = "Send Reset Email";
+    }
+  });
+
+  resendForm.addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    const email = resendEmail.value.trim() || loginEmail.value.trim();
+    const accountNumber = resendAccountNumber.value.trim() || loginAccountNumber.value.trim();
+
+    if (!isValidEmail(email)) {
+      resendStatus.textContent = "Please enter a valid email first.";
+      return;
+    }
+
+    resendBtn.disabled = true;
+    resendBtn.textContent = "Sending...";
+    resendStatus.textContent = "Sending a new verification email...";
+
+    try {
+      const res = await fetch(RESEND_URL, {
+        method: "POST",
+        credentials: "include",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          email: email,
+          accountNumber: accountNumber
+        })
+      });
+
+      const data = await res.json().catch(function () { return {}; });
+
+      if (!res.ok || !data.success) {
+        resendStatus.textContent = data.message || "Failed to resend verification email.";
+        resendBtn.disabled = false;
+        resendBtn.textContent = "Resend Verification Email";
+        return;
+      }
+
+      resendStatus.textContent = data.message || "Verification email sent successfully.";
+      resendBtn.disabled = false;
+      resendBtn.textContent = "Resend Verification Email";
+    } catch (err) {
+      resendStatus.textContent = "Network error. Please refresh and try again.";
+      resendBtn.disabled = false;
+      resendBtn.textContent = "Resend Verification Email";
+    }
+  });
+
+  handleQueryStates();
+})();
+</script>    </div>
+</div><div id="jw-element-672392428" data-jw-element-id="672392428" class="jw-tree-node jw-element jw-button jw-node-is-last-child">
+    <div class="jw-btn-container jw-btn-is-center">
+            <a href="/how-it-works" title="How it works" class="jw-element-content jw-btn jw-btn--size-medium jw-btn--icon-position-start" style="">
+                        <span class="jw-btn-caption">
+                How it works            </span>
+        </a>
+    </div>
+</div></div></div></div></div></div>            </div>
+</main>
+    </div>
