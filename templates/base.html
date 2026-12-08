@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<meta name="robots" content="{{robots}}">
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="https://www.noahark369.com/assets/brand/logo.png">
+<meta name="theme-color" content="#0b1b3a">
+<link rel="icon" href="/assets/brand/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script>window.NA_API_BASE = "{{api_base}}";</script>
+</head>
+<body class="{{page_class}}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="wrap topbar__in">
+    <a class="brand" href="/" aria-label="NoahArk369 home"><img src="/assets/brand/logo.png" alt="" width="44" height="41"><span>NoahArk<b>369</b></span></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" data-menu-btn><span></span><span></span><span></span></button>
+    <nav class="nav" data-nav>{{nav}}</nav>
+    <div class="topbar__cta">
+      <a class="btn btn--ghost btn--sm" href="/login-account">Sign in</a>
+      <a class="btn btn--gold btn--sm" href="/user-gateway">Client Area</a>
+    </div>
+  </div>
+</header>
+<main id="main">
+{{body}}
+</main>
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <a class="brand brand--light" href="/"><img src="/assets/brand/logo-white.png" alt="" width="44" height="39"><span>NoahArk<b>369</b></span></a>
+      <p class="muted">A disciplined Gold (XAUUSD) Expert Advisor for MetaTrader 4 &amp; 5 — built for investors who value capital protection.</p>
+      {{social}}
+    </div>
+    <div>
+      <h4>Product</h4>
+      <a href="/about-noahark369/how-noahark-works">How it works</a>
+      <a href="/performance-backtests">Performance &amp; backtests</a>
+      <a href="/subscription-plans">Subscription plans</a>
+      <a href="/download-products">Download products</a>
+      <a href="/affiliate-program">Affiliate program</a>
+    </div>
+    <div>
+      <h4>Legal</h4>
+      <a href="/terms-conditions">Terms &amp; conditions</a>
+      <a href="/privacy-policy">Privacy policy</a>
+      <a href="/refund-policy">Refund policy</a>
+      <a href="/cancellation-policy">Cancellation policy</a>
+      <a href="/data-safety">Data safety</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="mailto:{{email_sales}}">{{email_sales}}</a>
+      <a href="mailto:{{email_support}}">{{email_support}}</a>
+      <a href="/customer-care-support-survey">Customer care survey</a>
+      <p class="muted small">{{address}}</p>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <p>© {{year}} NoahArk369. All rights reserved.</p>
+    <p class="muted small">Trading involves substantial risk. Past performance and backtests do not guarantee future results.</p>
+  </div>
+</footer>
+<div class="chat" data-chat>
+  <div class="chat__panel" role="dialog" aria-label="Contact NoahArk369" aria-hidden="true">
+    <div class="chat__head"><img src="/assets/brand/logo.png" alt=""><div><strong>NoahArk369 Support</strong><small>We usually reply within a few hours</small></div><button class="chat__close" aria-label="Close" data-chat-close>×</button></div>
+    <div class="chat__body">
+      <p class="chat__bubble">Hello 👋 How can we help you today?</p>
+      <a class="chat__btn chat__btn--wa" href="{{whatsapp}}" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      <a class="chat__btn chat__btn--tg" href="{{telegram}}" target="_blank" rel="noopener">Chat on Telegram</a>
+      <a class="chat__btn" href="mailto:{{email_support}}?subject=NoahArk369%20Support%20Request">Email technical support</a>
+    </div>
+  </div>
+  <button class="chat__launcher" aria-label="Contact us" data-chat-open><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2z"/></svg><span>Contact</span></button>
+</div>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>
