@@ -154,6 +154,14 @@ def contact_form(ctx):
             '<input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">'
             '<button class="btn btn--primary" type="submit">Send message</button><p class="form-status" role="status"></p></form>')
 
+DECOR = re.compile(r'^(<hr class="divider">|<div style="height:\d+px"></div>)$')
+def join_trim(parts):
+    """Join converted parts, dropping spacers/dividers at the start and end (they only add uneven gaps)."""
+    parts = [p for p in parts if p and p.strip()]
+    while parts and DECOR.match(parts[0]): parts.pop(0)
+    while parts and DECOR.match(parts[-1]): parts.pop()
+    return "".join(parts)
+
 def convert(n, ctx):
     t = jw_type(n)
     if t == "strip-root":
@@ -161,7 +169,7 @@ def convert(n, ctx):
     if t == "strip":
         accent = n.has("jw-strip--color-accent")
         ctx["strip_i"] += 1
-        inner = "".join(convert(c, ctx) for c in children_elements(n))
+        inner = join_trim([convert(c, ctx) for c in children_elements(n)])
         if not inner.strip(): return ""
         kind = "hero" if (accent and ctx["strip_i"] == 1) else ("band" if accent else "plain")
         return '<section class="sec sec--%s"><div class="wrap">%s</div></section>\n' % (kind, inner)
@@ -171,13 +179,23 @@ def convert(n, ctx):
         for c in cols:
             m = re.search(r"width:\s*([\d.]+)%", c.attrs.get("style", ""))
             widths.append(round(float(m.group(1)) / 10, 2) if m else 1)
-        inner = "".join('<div class="col">%s</div>' % "".join(convert(e, ctx) for e in children_elements(c)) for c in cols)
+        bodies = [join_trim([convert(e, ctx) for e in children_elements(c)]) for c in cols]
+        if not any(b.strip() for b in bodies): return ""
+        def col_html(b):
+            cls = "col"
+            if ("Contact" in b and "Details" in b or 'class="map-card"' in b) and "<form" not in b: cls += " col--info"
+            elif len(cols) >= 3 and re.search(r'<a class="btn btn--primary"[^>]*>[^<]*</a></p>$', b) and '<div class="card">' not in b:
+                cls += " col--panel"
+            return '<div class="%s">%s</div>' % (cls, b)
+        inner = "".join(col_html(b) for b in bodies)
+        all_cards = all(re.match(r'^<div class="card">', b) for b in bodies if b.strip())
+        mod = (" cols--many" if len(cols) >= 5 else "") + (" cols--cards" if all_cards else "")
         gtc = " ".join("%sfr" % w for w in widths)
-        return '<div class="cols" style="--gtc:%s">%s</div>' % (gtc, inner)
+        return '<div class="cols%s" style="--gtc:%s">%s</div>' % (mod, gtc, inner)
     if t == "column":
         return "".join(convert(e, ctx) for e in children_elements(n))
     if t == "box":
-        return '<div class="card">%s</div>' % "".join(convert(e, ctx) for e in children_elements(n))
+        return '<div class="card">%s</div>' % join_trim([convert(e, ctx) for e in children_elements(n)])
     if t == "image-text":
         body = n.find(lambda x: x.has("jw-element-imagetext-text"))
         img = n.find(lambda x: x.tag == "img")

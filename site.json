@@ -11,19 +11,56 @@
     "youtube": "https://youtube.com/@NoahArk369"
   },
   "nav": [
-    {"href": "/", "label": "Home"},
-    {"href": "/about-noahark369", "label": "About", "children": [
-      {"href": "/about-noahark369", "label": "About NoahArk369"},
-      {"href": "/about-noahark369/how-noahark-works", "label": "How NoahArk Works"},
-      {"href": "/about-noahark369/differentiation", "label": "Differentiation"},
-      {"href": "/how-it-works", "label": "Activation Process"}
-    ]},
-    {"href": "/performance-backtests", "label": "Performance"},
-    {"href": "/crisis-day", "label": "Crisis Day"},
-    {"href": "/subscription-plans", "label": "Plans"},
-    {"href": "/download-products", "label": "Downloads"},
-    {"href": "/affiliate-program", "label": "Affiliate"},
-    {"href": "/faq", "label": "FAQ"}
+    {
+      "href": "/",
+      "label": "Home"
+    },
+    {
+      "href": "/about-noahark369",
+      "label": "About",
+      "children": [
+        {
+          "href": "/about-noahark369",
+          "label": "About NoahArk369"
+        },
+        {
+          "href": "/about-noahark369/how-noahark-works",
+          "label": "How NoahArk Works"
+        },
+        {
+          "href": "/about-noahark369/differentiation",
+          "label": "Differentiation"
+        },
+        {
+          "href": "/how-it-works",
+          "label": "Activation Process"
+        }
+      ]
+    },
+    {
+      "href": "/performance-backtests",
+      "label": "Performance"
+    },
+    {
+      "href": "/crisis-day",
+      "label": "Crisis Day"
+    },
+    {
+      "href": "/subscription-plans",
+      "label": "Plans"
+    },
+    {
+      "href": "/download-products",
+      "label": "Downloads"
+    },
+    {
+      "href": "/affiliate-program",
+      "label": "Affiliate"
+    },
+    {
+      "href": "/faq",
+      "label": "FAQ"
+    }
   ],
   "sources": {
     "/": "/",
@@ -65,16 +102,37 @@
     "/404": "pages/404.html"
   },
   "pages": {
-    "/get-access-ar": {"lang": "ar"},
-    "/email-preferences": {"title": "NoahArk369 | Email Preferences", "noindex": true},
-    "/admin": {"title": "NoahArk369 | Admin", "noindex": true},
-    "/404": {"title": "NoahArk369 | Page not found", "noindex": true}
+    "/get-access-ar": {
+      "lang": "ar"
+    },
+    "/email-preferences": {
+      "title": "NoahArk369 | Email Preferences",
+      "noindex": true
+    },
+    "/admin": {
+      "title": "NoahArk369 | Admin",
+      "noindex": true
+    },
+    "/404": {
+      "title": "NoahArk369 | Page not found",
+      "noindex": true
+    }
   },
   "noindex": [
-    "/create-account", "/create-second-account", "/login-account", "/user-gateway", "/user-profile",
-    "/requirements-pre-qualify-buyers", "/activation-form-response", "/subscription-start",
-    "/payment-success", "/payment-cancelled", "/successful-subscription", "/failed-subscription",
-    "/email-preferences", "/customer-care-support-survey"
+    "/create-account",
+    "/create-second-account",
+    "/login-account",
+    "/user-gateway",
+    "/user-profile",
+    "/requirements-pre-qualify-buyers",
+    "/activation-form-response",
+    "/subscription-start",
+    "/payment-success",
+    "/payment-cancelled",
+    "/successful-subscription",
+    "/failed-subscription",
+    "/email-preferences",
+    "/customer-care-support-survey"
   ],
   "redirects": {
     "/home-1": "/",
@@ -98,7 +156,8 @@
   },
   "text_fixes": {
     "noahark365.com": "noahark369.com",
-    "NoahaArk369": "NoahArk369"
+    "NoahaArk369": "NoahArk369",
+    "noaharak369": "noahark369"
   },
   "extra_images": {
     "https://primary.jwwb.nl/public/h/e/p/temp-dzmypkfomgzvcbvhapqg/17-593-64-high.png": "images/520_gallery-17-593-64-high.png",
