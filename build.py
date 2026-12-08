@@ -301,7 +301,14 @@ def page(path, meta, body, ctx):
         "{{page_class}}": "page-" + (path.strip("/").replace("/", "-") or "home"),
     }
     for k, v in rep.items(): base = base.replace(k, v)
+    # cache-busting: assets are cached for 7 days, so every build links them with a content hash
+    for asset in ("/assets/css/site.css", "/assets/js/site.js"):
+        base = base.replace('"%s"' % asset, '"%s?v=%s"' % (asset, ASSET_VER.get(asset, "")))
     return base
+
+import hashlib
+ASSET_VER = {a: hashlib.sha256(open(os.path.join(ROOT, a.lstrip("/")), "rb").read()).hexdigest()[:10]
+             for a in ("/assets/css/site.css", "/assets/js/site.js")}
 
 def out_path(path):
     if path == "/": return os.path.join(DIST, "index.html")
