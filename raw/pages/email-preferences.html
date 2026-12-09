@@ -1,4 +1,4 @@
-<!-- source: /email-preferences | title: NoahArk369 | Failed Subscription -->
+<!-- source: /email-preferences | title: NoahArk369 | Email Preferences -->
 <div class="main-content">
     
 <main id="main-content" class="block-content">
@@ -8,7 +8,7 @@
     <div class="jw-strip__background-container"><div class="jw-strip__background"></div></div><div class="jw-strip__content-container"><div class="jw-strip__content jw-responsive">
                     <div id="jw-element-842302611" data-jw-element-id="842302611" class="jw-tree-node jw-element jw-image-text jw-node-is-first-child jw-node-is-last-child">
     <div class="jw-element-imagetext-text">
-            <h1 data-start="234" data-end="263" class="jw-heading-130">Failed Subscription!</h1>    </div>
+            <h1 id="na-prefs-title" data-start="234" data-end="263" class="jw-heading-130">Unsubscribed Successfully</h1>    </div>
 </div></div></div></div><div id="jw-element-842302610" data-jw-element-id="842302610" class="jw-tree-node jw-element jw-strip jw-tree-container jw-responsive jw-strip--default jw-strip--style-color jw-strip--color-default jw-strip--padding-both jw-strip--vertical-padding-default jw-strip--border-shape-none jw-node-is-last-child">
     <div class="jw-strip__background-container"><div class="jw-strip__background"></div></div><div class="jw-strip__content-container"><div class="jw-strip__content jw-responsive"><div id="jw-element-842302612" data-jw-element-id="842302612" class="jw-tree-node jw-element jw-html jw-node-is-first-child">
     <div class="jw-html-wrapper">
@@ -30,6 +30,7 @@
   };
   var key = q.get("status") === "unsubscribed" ? "unsubscribed" : (q.get("reason") || "");
   document.getElementById("na-prefs-msg").textContent = msgs[key] || "We could not process your unsubscribe request.";
+  if (key !== "unsubscribed") { var t = document.querySelector("main h1") || document.querySelector("h1"); if (t) t.textContent = "Unsubscribe Failed"; }
 })();
 </script>    </div>
 </div><div id="jw-element-842302613" data-jw-element-id="842302613" class="jw-tree-node jw-element jw-button jw-node-is-last-child">
